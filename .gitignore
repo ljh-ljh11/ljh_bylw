@@ -1,0 +1,28 @@
+﻿# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Training checkpoints
+checkpoints/
+
+# Cache
+precomputed_patch_scores/
+
+# Evaluation results
+eval_results*/
+final_test_result/
+train_A_B_C_D_result/
+
+# Visualization outputs
+vit_attention_vis/
+
+data/
+
+吕继宏毕设代码以及可见光红外图片结果/
